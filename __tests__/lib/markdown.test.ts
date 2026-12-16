@@ -1,4 +1,5 @@
-import {buildSummary, parseOrderValue} from '../../lib/markdown';
+import {parseOrderValue} from '../../lib/frontmatter';
+import {buildSummary} from '../../lib/markdown-summary';
 
 describe('buildSummary', () => {
     it('returns an empty string when content is blank', () => {
